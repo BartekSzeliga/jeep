@@ -1,0 +1,6 @@
+.\find-vin-photos.ps1 1C4RJFDJ3KC706732
+
+
+ W Git Bash odpalisz go przez PowerShella:
+
+  powershell.exe -ExecutionPolicy Bypass -File ./find-vin-photos.ps1 1C4RJFCT2KC660393

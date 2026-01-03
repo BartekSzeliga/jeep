@@ -1,0 +1,236 @@
+﻿{
+    "vin":  "1C4RJFCTXJC135550",
+    "generatedAtUtc":  "2026-01-03T08:16:17Z",
+    "vehiclebidSearch":  "https://vehiclebid.info/search?vin=1C4RJFCTXJC135550",
+    "lots":  [
+
+             ],
+    "directChecks":  [
+                         {
+                             "site":  "stat.vin",
+                             "url":  "https://stat.vin/cars/1C4RJFCTXJC135550",
+                             "status":  403,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Just a moment...",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "auction-history.com",
+                             "url":  "https://auction-history.com/v/1C4RJFCTXJC135550",
+                             "status":  404,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  null,
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "auctionhistory.io",
+                             "url":  "https://auctionhistory.io/v/1C4RJFCTXJC135550",
+                             "status":  404,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Auctionhistory.io",
+                             "vinFound":  false,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "bidfax.info",
+                             "url":  "https://bidfax.info/?vin=1C4RJFCTXJC135550",
+                             "status":  403,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Just a moment...",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "bidfax.info/vin",
+                             "url":  "https://bidfax.info/vin/1C4RJFCTXJC135550",
+                             "status":  403,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Just a moment...",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "bidstat.info",
+                             "url":  "https://bidstat.info/search/1C4RJFCTXJC135550",
+                             "status":  404,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "404: This page could not be found",
+                             "vinFound":  false,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "bidinfo.app",
+                             "url":  "https://bidinfo.app/search?vin=1C4RJFCTXJC135550",
+                             "status":  403,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Just a moment...",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "plc.ua",
+                             "url":  "https://plc.ua/en/search?vin=1C4RJFCTXJC135550",
+                             "status":  403,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Just a moment...",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "autobidmaster",
+                             "url":  "https://www.autobidmaster.com/en/search/?search=1C4RJFCTXJC135550&fallback=true",
+                             "status":  200,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Accident Vehicles: Repairable Cars, Motorcycles, Jetskis, Trucks",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "bid.cars",
+                             "url":  "https://bid.cars/en/search?search=1C4RJFCTXJC135550",
+                             "status":  200,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Car Auctions With Shipping Service to European Destinations | Bid.Cars",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "copart",
+                             "url":  "https://www.copart.com/lotSearchResults?free=true&query=1C4RJFCTXJC135550",
+                             "status":  302,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Loading",
+                             "vinFound":  false,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         },
+                         {
+                             "site":  "iaai",
+                             "url":  "https://www.iaai.com/VehicleSearch?SearchVin=1C4RJFCTXJC135550",
+                             "status":  200,
+                             "error":  null,
+                             "contentSource":  "direct",
+                             "title":  "Salvage Vehicles For Sale | IAA",
+                             "vinFound":  true,
+                             "proxyUrl":  null,
+                             "proxyStatus":  null,
+                             "proxyError":  null
+                         }
+                     ],
+    "auctionHistory":  {
+                           "url":  "https://auction-history.com/v/1C4RJFCTXJC135550",
+                           "title":  null,
+                           "lotNumber":  null,
+                           "photos":  [
+
+                                      ]
+                       },
+    "statVin":  {
+                    "url":  "https://stat.vin/cars/1C4RJFCTXJC135550",
+                    "title":  "Just a moment...",
+                    "contentSource":  "direct",
+                    "lotNumber":  null,
+                    "damage":  null,
+                    "location":  null,
+                    "odometer":  null,
+                    "photos":  [
+
+                               ]
+                },
+    "preAccidentSources":  {
+                               "queriesBase":  [
+                                                   "1C4RJFCTXJC135550",
+                                                   "1C4RJFCTXJC135550 racewaychrysler",
+                                                   "1C4RJFCTXJC135550 facebook"
+                                               ],
+                               "queriesExtra":  [
+                                                    "1C4RJFCTXJC135550 site:stat.vin",
+                                                    "1C4RJFCTXJC135550 site:bidstat.info",
+                                                    "1C4RJFCTXJC135550 site:bidinfo.app",
+                                                    "1C4RJFCTXJC135550 site:plc.ua",
+                                                    "1C4RJFCTXJC135550 site:auction-history.com",
+                                                    "1C4RJFCTXJC135550 site:auctionhistory.io",
+                                                    "1C4RJFCTXJC135550 site:bidfax.info",
+                                                    "1C4RJFCTXJC135550 site:bid.cars",
+                                                    "1C4RJFCTXJC135550 site:autobidcar.com",
+                                                    "1C4RJFCTXJC135550 site:autobidmaster.com",
+                                                    "1C4RJFCTXJC135550 site:copart.com",
+                                                    "1C4RJFCTXJC135550 site:iaai.com",
+                                                    "1C4RJFCTXJC135550 site:cargurus.com",
+                                                    "1C4RJFCTXJC135550 site:autotrader.com",
+                                                    "1C4RJFCTXJC135550 site:autotrader.ca",
+                                                    "1C4RJFCTXJC135550 site:cars.com"
+                                                ],
+                               "deepSearchUsed":  true,
+                               "filtered":  [
+
+                                            ],
+                               "all":  [
+
+                                       ],
+                               "preferredDomains":  [
+                                                        "facebook\\.com",
+                                                        "racewaychrysler\\.com",
+                                                        "stat\\.vin",
+                                                        "bidstat\\.info",
+                                                        "bidinfo\\.app",
+                                                        "plc\\.ua",
+                                                        "auction-history\\.com",
+                                                        "auctionhistory\\.io",
+                                                        "bidfax\\.info",
+                                                        "bid\\.cars",
+                                                        "autobidcar\\.com",
+                                                        "autobidmaster\\.com",
+                                                        "copart\\.com",
+                                                        "iaai\\.com",
+                                                        "cargurus\\.com",
+                                                        "autotrader\\.com",
+                                                        "autotrader\\.ca",
+                                                        "cars\\.com",
+                                                        "dealer",
+                                                        "inventory",
+                                                        "marketcheck"
+                                                    ],
+                               "delayMs":  350,
+                               "maxRetries":  2,
+                               "proxyFallback":  false
+                           },
+    "warnings":  [
+
+                 ],
+    "outputFile":  "vin-1C4RJFCTXJC135550.json"
+}
