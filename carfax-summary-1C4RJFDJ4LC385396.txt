@@ -1,0 +1,40 @@
+CARFAX summary for VIN 1C4RJFDJ4LC385396
+
+Vehicle
+- 2020 JEEP GRAND CHEROKEE SRT
+- Engine: 6.4L V8, gasoline
+- Driveline: rear wheel drive with 4x4
+
+Key flags
+- Vehicle reported stolen (12/09/2022)
+- Branded titles: Salvage, Rebuilt (problem found)
+- Total loss reported (10/01/2025)
+- Accident/Damage: Severe Damage flagged in history
+- Warranty likely voided by manufacturer
+
+Ownership summary
+- 2 previous owners (Personal -> Lease)
+- States: Illinois -> Illinois, Tennessee
+- Year purchased: 2020 (owner 1), 2022 (owner 2)
+- Estimated length of ownership: 2 yrs 3 mo (owner 1), 2 yrs 6 mo (owner 2)
+- Last reported odometer: 13,922 miles (12/08/2022)
+- Estimated miles per year: 6,359/yr (owner 1)
+
+Timeline (from CARFAX)
+- 08/30/2020: Vehicle serviced (Barrington, IL)
+- 09/30/2020: Vehicle purchase reported; titled/registered as personal (IL)
+- 10/16/2020: Title issued/updated; registration renewed; first owner; color white (Lake Zurich, IL)
+- 10/30/2020: Vehicle serviced; maintenance inspection; washed/detailed (Barrington, IL)
+- 01/21/2022: Vehicle serviced; maintenance; brakes checked; oil and filter changed (Barrington, IL)
+- 10/12/2022: Registration issued/renewed; correction to record (IL)
+- 10/14/2022: Vehicle serviced; maintenance; new keys cut (Barrington, IL)
+- 12/08/2022: Vehicle serviced; brakes checked; oil and filter changed; tires rotated (Barrington, IL)
+- 12/09/2022: Vehicle reported stolen (IL)
+- 12/09/2022: Insurance claim paid due to theft
+- 12/30/2022: Vehicle purchase reported (IL)
+- 01/31/2023: Salvage title/certificate issued; rebuilt title issued; lien reported; lease vehicle (Lisle, IL)
+- 07/10/2025: Vehicle purchase reported (TN)
+- 10/01/2025: Damage report - TOTAL LOSS VEHICLE
+- 10/01/2025: Title/registration issued to insurance company; correction to record (TN; Oklahoma City, OK)
+
+Report timestamp: 2026-01-13 01:40:56 AM (CST)

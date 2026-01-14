@@ -1,0 +1,59 @@
+CARFAX summary for VIN 1C4RJFDJ0JC431965
+
+Vehicle
+- 2018 JEEP GRAND CHEROKEE SRT
+- Engine: 6.4L V8    F OHV  16V
+- Driveline: REAR WHEEL DRIVE W/ 4X4
+- Fuel: GASOLINE
+
+Key flags
+- Branded Title: Salvage
+
+Title history
+- Damage Brands: Problem Found
+  Salvage | Junk | Rebuilt | Fire | Flood | Hail | Lemon
+- Odometer Brands: No Problem
+  Not Actual Mileage | Exceeds Mechanical Limits
+
+Additional history
+- Total Loss: No Issues Reported
+  No total loss reported to CARFAX.
+- Structural Damage: No Issues Reported
+  CARFAX recommends that you have this vehicle inspected by a collision repair specialist.
+- Airbag Deployment: Airbag Deployment
+  Airbag deployment reported: 08/27/2019.
+- Odometer Check: No Issues Indicated
+  No indication of an odometer rollback.
+- Accident / Damage: Severe Damage
+  DMV title problems reported. Accident reported: 08/27/2019.
+- Manufacturer Recall: No Recalls Reported
+  No open recalls reported to CARFAX.
+- Basic Warranty: Warranty Voided
+  Original manufacturer warranty likely voided by manufacturer.
+
+Ownership summary
+- Year purchased: 2018
+- Type of owner: ---
+- Estimated length of ownership: 7 yrs. 2 mo.
+- Owned in the following states/provinces: Ontario
+- Estimated miles driven per year: ---
+- Last reported odometer reading: 8,823
+
+Accident/damage records
+- 08/27/2019: Accident reported: moderate damage / Vehicle towed / Airbag deployed
+
+Timeline (by owner)
+Owner 1:
+- Not Reported: FCA US LLC
+- 11/07/2018: Etobicoke, ON; 416-743-9900 | Vehicle serviced / Vehicle washed/detailed / Odometer reported as 5 kilometers
+- 11/07/2018: Ontario; Ministry of Transportation | Registration issued or renewed / First owner reported / Passed safety inspection / Vehicle color noted as Black
+- 11/13/2018: Ontario; Ministry of Transportation | Odometer reading reported / Odometer reported as 100 kilometers
+- 11/15/2018: Etobicoke, ON; 416-743-9900 | Vehicle serviced / Vehicle washed/detailed
+- 12/20/2018: Etobicoke, ON; 416-743-9900 | Vehicle serviced / Odometer reported as 3,079 kilometers
+- 01/14/2019: Etobicoke, ON; 416-743-9900 | Vehicle serviced / Odometer reported as 3,600 kilometers
+- 02/15/2019: Etobicoke, ON; 416-743-9900 | Vehicle serviced / Odometer reported as 5,638 kilometers
+- 07/25/2019: Brampton, ON; 905-459-1810 | Vehicle serviced / Oil and filter changed / Safety inspection performed / Odometer reported as 14,199 kilometers
+- 08/27/2019: Ontario; Damage Report | Accident reported: moderate damage / Damage to front / Damage to left front / Damage to right front / Vehicle towed / Airbag deployed
+- 11/21/2019: Ontario; Ministry of Transportation | SALVAGE TITLE/CERTIFICATE ISSUED
+
+Report timestamp: 13.Jan.2026 02:12:02

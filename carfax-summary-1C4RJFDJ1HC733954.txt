@@ -1,0 +1,85 @@
+CARFAX summary for VIN 1C4RJFDJ1HC733954
+
+Vehicle
+- 2017 JEEP GRAND CHEROKEE SRT
+- Engine: 6.4L V8    F OHV  16V
+- Driveline: REAR WHEEL DRIVE W/ 4X4
+- Fuel: GASOLINE
+
+Key flags
+- Vehicle reported stolen
+
+Title history
+- Damage Brands: No Problem, No Problem, No Problem
+  Salvage | Junk | Rebuilt | Fire | Flood | Hail | Lemon
+- Odometer Brands: No Problem, No Problem, No Problem
+  Not Actual Mileage | Exceeds Mechanical Limits
+
+Additional history
+- Total Loss: No Issues Reported, No Issues Reported, No Issues Reported
+  No total loss reported to CARFAX.
+- Structural Damage: No Issues Reported, No Issues Reported, No Issues Reported
+  No structural damage reported to CARFAX.
+- Airbag Deployment: No Issues Reported, No Issues Reported, No Issues Reported
+  No airbag deployment reported to CARFAX.
+- Odometer Check: No Issues Indicated, No Issues Indicated, No Issues Indicated
+  No indication of an odometer rollback.
+- Accident / Damage: No Issues Reported, No Issues Reported, No Issues Reported
+  No accidents or damage reported to CARFAX.
+- Manufacturer Recall: No Recalls Reported, No Recalls Reported, No Recalls Reported
+  No open recalls reported to CARFAX.
+- Basic Warranty: Warranty Expired, Warranty Expired, Warranty Expired
+  Original warranty
+
+Ownership summary
+- Year purchased: 2017, 2025, 2025
+- Type of owner: Personal, Personal, Personal
+- Estimated length of ownership: 8 yrs. 2 mo., 2 months, 5 months
+- Owned in the following states/provinces: See Details, Ontario, Ontario
+- Estimated miles driven per year: See Details, ---, ---
+- Last reported odometer reading: 40,294, ---, ---
+
+Timeline (by owner)
+Owner 1:
+- Not Reported: FCA
+- 02/19/2017: Oakville, ON; 905-845-4211 | Vehicle serviced / Odometer reported as 14 kilometers
+- 02/21/2017: Ontario; Ministry of Transportation | Registration issued or renewed / First owner reported / Registered as personal vehicle / Passed safety inspection / Vehicle color noted as Black / Odometer reported as 1,999 kilometers
+
+Owner 2:
+- 04/29/2017: Ontario; Ministry of Transportation | Passed Ontario safety standards inspection / New owner reported / Vehicle color noted as Black
+- 07/22/2017: Oakville, ON; 905-845-4211 | Vehicle serviced / Odometer reported as 6,985 kilometers
+- 11/21/2017: Ontario; Ministry of Transportation | Odometer reading reported / Odometer reported as 9,588 kilometers
+- 01/04/2018: Ontario; Ministry of Transportation | Registration issued or renewed / Registered as personal vehicle
+- 06/19/2018: Oakville, ON; 905-845-4211 | Vehicle serviced / Odometer reported as 9,902 kilometers
+- 09/15/2018: Oakville, ON; 905-845-4211 | Vehicle serviced / Odometer reported as 10,224 kilometers
+- 12/10/2018: Ontario; Ministry of Transportation | Odometer reading reported / Odometer reported as 11,100 kilometers
+- 01/04/2019: Ontario; Ministry of Transportation | Registration issued or renewed / Registered as personal vehicle
+- 06/04/2019: Oakville, ON; 905-845-4211 | Vehicle serviced / Odometer reported as 14,763 kilometers
+- 11/14/2019: Oakville, ON; 905-845-4211 | Vehicle serviced / Fuel system cleaned/serviced / Induction system serviced / Tire(s) mounted / Odometer reported as 19,933 kilometers
+- 04/16/2020: Oakville, ON; 905-845-4211 | Vehicle serviced / Four wheel alignment performed / Oil and filter changed / Tire(s) mounted / Odometer reported as 24,431 kilometers
+- 12/23/2020: Ontario; Ministry of Transportation | Odometer reading reported / Odometer reported as 31,276 kilometers
+- 01/04/2021: Ontario; Ministry of Transportation | Registration issued or renewed / Registered as personal vehicle / Vehicle color noted as Black
+- 12/10/2021: Ontario; Ministry of Transportation | Odometer reading reported / Odometer reported as 37,435 kilometers
+- 01/04/2022: Ontario; Ministry of Transportation | Registration issued or renewed / Registered as personal vehicle / Vehicle color noted as Black
+
+Owner 3:
+- 09/02/2022: Ontario; Ministry of Transportation | Passed Ontario safety standards inspection / New owner reported / Vehicle color noted as Black
+- 09/03/2022: Oakville, ON | Vehicle offered for sale / Odometer reported as 40,160 kilometers
+- 09/06/2022: Ontario; Ministry of Transportation | Passed Ontario safety standards inspection / Dealer took registration of this vehicle while it was in inventory / Vehicle color noted as Black
+- 09/19/2022: Oakville, ON | Vehicle sold / Odometer reported as 40,300 kilometers
+- 09/20/2022: Oakville, ON | Vehicle serviced / Oil and filter changed / Paint protection applied
+
+Owner 4:
+- 09/22/2022: Ontario; Ministry of Transportation | Passed Ontario safety standards inspection / Registration issued or renewed / New owner reported / Vehicle color noted as Black / Odometer reported as 40,322 kilometers
+- 02/17/2024: Service Facility; Mississauga, ON | Vehicle serviced / Maintenance inspection completed / Recommended maintenance performed / Antifreeze/coolant checked / Brakes checked / Oil and filter changed / Tires rotated / Odometer reported as 55,320 kilometers
+- 03/19/2024: Ontario; Ministry of Transportation | Registration issued or renewed
+- 10/10/2024: Service Facility; Mississauga, ON | Vehicle serviced / Differential fluid flushed/changed / Differential serviced / Transfer case serviced / Odometer reported as 64,847 kilometers
+- 04/04/2025: Ontario; Stolen Report | Vehicle reported stolen / Claim amount was CAD$32,307 / Vehicle towed
+
+Owner 5:
+- 05/16/2025: Ontario; Ministry of Transportation | Requires Ontario safety standards inspection / New owner reported / Vehicle color noted as Black
+
+Owner 6:
+- 07/17/2025: Ontario; Ministry of Transportation | Requires Ontario safety standards inspection / New owner reported / Vehicle color noted as Black
+
+Report timestamp: 13.Jan.2026 01:55:27
